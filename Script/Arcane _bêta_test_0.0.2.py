@@ -52,6 +52,17 @@ if home.strip().lower() == "oui":
     def touche_e(event):
         if xktl == True:
             print(inventaire)
+
+# Fonction Terminal xktl
+    def terminal_xktl(event):
+        if xktl == True:
+            print(" ")
+            terminalxktl = input("Terminal-xktl > ")
+            if terminalxktl == "impr(Hello World !)":
+                print("Hello World !")
+            else:
+                print("aucune commande trouvé")
+
 # Fonction exécutée quand le jeu "Nombre mystère" est activé
     def jeu_nombre_mystere():
         print(" ")
@@ -79,8 +90,9 @@ if home.strip().lower() == "oui":
     keyboard.on_press_key("a", touche_a)
     keyboard.on_press_key("m", touche_m)
     keyboard.on_press_key("e", touche_e)
+    keyboard.on_press_key("p", terminal_xktl)
     keyboard.add_word_listener("xktl", code_xktl, triggers=["enter"])
-    keyboard.add_word_listener("Nb", jeu_nombre_mystere, triggers=["enter"])
+    keyboard.add_word_listener("nb", jeu_nombre_mystere, triggers=["enter"])
     keyboard.add_word_listener("settings", parametres,triggers=["enter"])
 
     print(" ")
