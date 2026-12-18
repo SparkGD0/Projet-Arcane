@@ -14,6 +14,14 @@ utilisateur = input("Quel est ton nom ? ")
 if home.strip().lower() == "oui":
     print(" ")
     print(f"Bienvenue dans le programme Arcane.py Bêta test 0.0.2, {utilisateur} !")
+    print(" ")
+    print("      0")
+    print("     0 0")
+    print("    0   0")
+    print("   0     0")
+    print("  0       0")
+    print(" 0         0")
+    print("0000     0000")
 
 # Variables
     xktl = False
